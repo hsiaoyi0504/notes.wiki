@@ -2,3 +2,8 @@
   - `python setup.py sdist`
   - `twine upload --repository-url https://test.pypi.org/legacy/ dist/*`
   - `pip install --index-url https://test.pypi.org/simple/ gff3tool`
+
+- PyPI markdown support
+setuptools >= 38.6.0
+wheel >= 0.31.0
+twine >= 1.11.0
