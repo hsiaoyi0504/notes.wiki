@@ -4,6 +4,8 @@
   - `pip install --index-url https://test.pypi.org/simple/ gff3tool`
 
 - PyPI markdown support
+```
 setuptools >= 38.6.0
 wheel >= 0.31.0
 twine >= 1.11.0
+```
